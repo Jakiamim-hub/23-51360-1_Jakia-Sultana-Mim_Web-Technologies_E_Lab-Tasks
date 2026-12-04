@@ -34,4 +34,11 @@ git clone https://github.com/Jakiamim-hub/23-51360-1_Jakia-Sultana-Mim_Web-Techn
 - LT3: `LT3/index.html`
 - LT4: `LT4/index.html`
 
-**LT5_FLT1:** this needs a PHP server with MySQL (for example, XAMPP). The folder contains `changepass.php`, which also depends on `db.php`, `login.php`, `dashboard.php` and a `student` table. These are not included in this repository.
+**LT5_FLT1:** this folder contains `changepass.php`. The rest of the PHP code, including `db.php`, `login.php`, `dashboard.php` and the `student` table (in `un1.sql`), is in a separate repository: [web-technologies_final-lab](https://github.com/Jakiamim-hub/web-technologies_final-lab).
+ 
+To run the final lab project (with XAMPP):
+ 
+1. Copy the files from that repository into a folder inside `htdocs`.
+2. Start Apache and MySQL.
+3. In phpMyAdmin, create a database named `un1` and import `un1.sql`.
+4. Open `login.php` through `localhost`.
